@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Gaona</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Baralho</h1>
+    
+    <button onclick="criarBaralho()">1. CRIAR BARALHO</button>
+    <button onclick="puxarCarta()" id="btnPuxar" disabled>2. PUXAR CARTA</button>
+    
+    <div id="carta">
+        <!-- Aqui vai aparecer a carta -->
+    </div>
+    
+    <div class="info">
+        <p><strong>Cartas Restantes:</strong> <span id="restantes">0</span></p>
+        <p><strong>Status:</strong> <span id="status">Clique em "CRIAR BARALHO" para começar</span></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
